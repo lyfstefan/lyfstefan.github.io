@@ -8,13 +8,13 @@ These are my study notes on the ten volumes of the *Course of Theoretical Physic
 
 - Vol. 1: [Mechanics](files/landau/LL01_mechanics.pdf)
 - Vol. 2: [The Classical Theory of Fields](files/landau/LL02_fields.pdf)
-- Vol. 3: [Quantum Mechanics (Non-relativistic Theory)](files/landau/LL03_quantum.pdf)
+- Vol. 3: [Quantum Mechanics](files/landau/LL03_quantum.pdf)
 - Vol. 4: [Quantum Electrodynamics](files/landau/LL04_qed.pdf)
 - Vol. 5: [Statistical Physics, Part 1](files/landau/LL05_statphys1.pdf)
 - Vol. 6: [Fluid Mechanics](files/landau/LL06_fluids.pdf)
 - Vol. 7: [Theory of Elasticity](files/landau/LL07_elasticity.pdf)
 - Vol. 8: [Electrodynamics of Continuous Media](files/landau/LL08_media.pdf)
-- Vol. 9: [Statistical Physics, Part 2 (Theory of the Condensed State)](files/landau/LL09_condensed.pdf)
+- Vol. 9: [Statistical Physics, Part 2](files/landau/LL09_condensed.pdf)
 - Vol. 10: [Physical Kinetics](files/landau/LL10_kinetics.pdf)
 
 ## Condensed Matter Physics
