@@ -19,6 +19,13 @@ These are my study notes on the ten volumes of the *Course of Theoretical Physic
 
 ## Condensed Matter Physics
 
+### The Sachdev–Ye–Kitaev model
+
+A self-contained review of the SYK model and its relatives: large-N solution, conformal limit and Schwarzian, chaos and the four-point function, holography and JT gravity, spectral statistics, and condensed-matter applications (lattice models, strange metals, pairing). Every model is defined and every equation derived, and the analytic results are checked numerically.
+
+- [The Sachdev–Ye–Kitaev model: a review](files/syk/syk_review.pdf) (PDF)
+- [Numerical scripts](https://github.com/lyfstefan/syk-review) (GitHub)
+
 <!-- - Moiré materials
 - Electron-phonon coupling
 - Strongly correlated systems
