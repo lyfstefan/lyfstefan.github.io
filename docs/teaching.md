@@ -1,22 +1,36 @@
 # Teaching
 
-### Teaching Assistant, University of California, Riverside
+I served as a teaching assistant in the Department of Physics and Astronomy at the University of California, Riverside. The materials below include supplementary notes, worked solutions, and discussion slides.
 
-#### Advanced and Upper-Division Courses
+## Quantum Mechanics I–II
 
-- Winter 2024 — **PHYS 156B**: Quantum Mechanics II ([Discussion materials](teaching/phys156b.md))
-- Fall 2023 — **PHYS 156A**: Quantum Mechanics I ([Discussion materials](teaching/phys156a.md))
-- Spring 2023 — **PHYS 210C**: Electromagnetic Theory III (Graduate) ([Discussion materials](teaching/phys210c.md))
-- Winter 2022 — **PHYS 135B**: Electromagnetism II ([Discussion materials](teaching/phys135b.md))
+Led discussion sections for upper-division Quantum Mechanics I–II using Liboff's textbook. Wrote supplementary notes and guided students through problem sets.
 
+- **PHYS 156B: Quantum Mechanics II** — Winter 2024. [Notes and discussion materials](teaching/phys156b.md)
+- **PHYS 156A: Quantum Mechanics I** — Fall 2023. [Notes and discussion materials](teaching/phys156a.md)
 
+## Electromagnetic Theory III
 
-#### Introductory Physics
+**PHYS 210C, graduate — Spring 2023.** Wrote supplementary notes using textbooks by Franklin and Landau.
 
-- Summer 2023 — **PHYS 002A**: General Physics I ([Discussion materials](teaching/phys002a.md))
-- Fall 2021 — **PHYS 040A**: General Physics I ([Discussion materials](teaching/phys040a.md))
+[Supplementary notes](teaching/phys210c.md)
 
-#### Physics Laboratories
+## Electromagnetism II
+
+**PHYS 135B — Winter 2022.** Led discussion sections, worked through problem sets, and wrote supplementary notes for upper-division electromagnetism.
+
+[Notes and discussion materials](teaching/phys135b.md)
+
+## General Physics I
+
+Led discussion sections for introductory physics and provided worked solutions and slides.
+
+- **PHYS 002A** — Summer 2023. [Worked solutions and slides](teaching/phys002a.md)
+- **PHYS 040A** — Fall 2021. [Worked solutions and slides](teaching/phys040a.md)
+
+## General Physics Laboratories I–III
+
+Provided laboratory instruction for introductory physics experiments between 2018 and 2022.
 
 - Fall 2022 — **PHYS 040A**: General Physics Laboratory I
 - Fall 2021 — **PHYS 040A**: General Physics Laboratory I
@@ -30,3 +44,8 @@
 - Fall 2019 — **PHYS 040C**: General Physics Laboratory III
 - Winter 2019 — **PHYS 040A**: General Physics Laboratory I
 - Fall 2018 — **PHYS 02LA**: General Physics Laboratory I
+
+## Teaching Awards
+
+- **Outstanding Teaching Award**, Graduate Division, University of California, Riverside — 2024.
+- **Outstanding Teaching Assistant Award**, Department of Physics and Astronomy, University of California, Riverside — 2024.

@@ -2,115 +2,82 @@
 
 <div class="hero-grid">
   <div class="hero-image">
-    <img src="profile.png" alt="Yifan Liu（刘异凡）">
+    <img src="profile.png" alt="Yifan Liu（刘异凡）" width="200">
   </div>
   <div class="hero-text">
     <p>
-      I am a Ph.D. candidate in Condensed Matter Theory at <a href="https://www.ucr.edu/" target="_blank" rel="noopener">the University of California, Riverside</a>, advised by <a href="https://profiles.ucr.edu/app/home/profile/vivekj" target="_blank" rel="noopener">Prof. Vivek Aji</a>.
-      Prior to joining UCR, I received my B.S. in Physics from <a href="https://physics.bit.edu.cn/en/" target="_blank" rel="noopener">Beijing Institute of Technology</a> in 2018.
-      My research interests include strongly correlated electronic systems, moiré materials, and non-Hermitian physics.
+      I received my Ph.D. in Physics from <a href="https://www.ucr.edu/" target="_blank" rel="noopener">the University of California, Riverside</a> in 2026, where I worked on condensed matter theory under the supervision of <a href="https://profiles.ucr.edu/app/home/profile/vivekj" target="_blank" rel="noopener">Prof. Vivek Aji</a>.
+      I received my B.S. in Physics from <a href="https://physics.bit.edu.cn/en/" target="_blank" rel="noopener">Beijing Institute of Technology</a> in 2018.
     </p>
-    
     <p>
-      I am currently studying twisted bilayer graphene and other moire materials with a focus on electron-phonon coupling and its implications for correlated phases.
+      My research combines analytical models and numerical calculations to study electron–phonon interactions and correlated phases in quantum materials. My work includes phonon-assisted optical absorption, electron–phonon coupling in twisted TMD homobilayers, bond ordering in flux phases, and loop-current fluctuations. I have also studied localization in non-Hermitian quantum walks.
     </p>
-
     <p>
       Outside of physics, I enjoy hiking, cooking, and classical music.
     </p>
-
-    <!-- <div class="contact-links">
-      <a href="mailto:yliu545@ucr.edu">Email</a> |
-      <a href="https://scholar.google.com/citations?user=mXwRRVQAAAAJ&hl=en&authuser=1" target="_blank">Google Scholar</a> |
-      <a href="https://github.com/lyfstefan" target="_blank">GitHub</a>
-    </div> -->
-
   </div>
 </div>
 
-
-
-
-
-:material-email: [Email](mailto:yliu545@ucr.edu) | :material-school: [Google Scholar](https://scholar.google.com/citations?user=mXwRRVQAAAAJ&hl=en&authuser=1) | :fontawesome-brands-github: [GitHub](https://github.com/lyfstefan)| :fontawesome-brands-orcid: [ORCID](https://orcid.org/0000-0003-1453-9851)
-
-
----
-## Research Interests
-
-
-<div class="interests-grid">
-  <div class="interest-card">Strongly correlated systems</div>
-  <div class="interest-card">Moiré materials</div>
-  <div class="interest-card">Electron-phonon coupling</div>
-  <div class="interest-card">Twisted bilayer graphene and TMDs</div>
-  <div class="interest-card">Non-Hermitian systems</div>
+<div class="profile-links" markdown="1">
+[:material-email: Email](mailto:yliu545@ucr.edu) | [:material-school: Google Scholar](https://scholar.google.com/citations?user=mXwRRVQAAAAJ) | [:fontawesome-brands-github: GitHub](https://github.com/lyfstefan) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0003-1453-9851) | [:material-file-document-outline: CV](cv.md)
 </div>
 
 ---
-## Publications
 
+## Research Interests
 
-1. **Y. Liu**, V. Aji,  
-   [*Bond ordering in flux phases of interacting spinless fermions on the square lattice*](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.113.045140),  
-   **Physical Review B** **113**, 045140 (2026).
+<div class="interests-grid">
+  <div class="interest-card">Electron–phonon interactions and optical response</div>
+  <div class="interest-card">Moiré materials and TMD heterostructures</div>
+  <div class="interest-card">Correlated phases and loop-current order</div>
+  <div class="interest-card">Non-Hermitian quantum dynamics</div>
+</div>
 
-2. **Y. Liu**, R. Dawson, N. Gabor, V. Aji,  
-   [*Phonon-assisted absorption in transition metal dichalcogenide heterostructures*](https://doi.org/10.1103/v3sr-lg47),  
-   **Physical Review B** **113**, 235306 (2026).
-
-3. **Y. Liu**, V. M. Aji,  
-   *Fluctuations of loop current order*,  
-   in preparation.
-
-4. R. Zhang, **Y. F. Liu**, T. Chen,  
-   [*Non-Hermiticity-induced quantum control of localization in quantum walks*](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.102.022218),  
-   **Physical Review A** **102**(2), 022218 (2020).
-
-
-<!-- <div class="pub-list" markdown="1">
-
-1. **Y. Liu**, V. Aji,  
-   [*Bond ordering in flux phases of interacting spinless fermions on the square lattice*](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.113.045140),  
-   **Physical Review B** **113**, 045140 (2026).
-
-2. **Y. Liu**, R. Dawson, N. Gabor, V. Aji,  
-   [*Phonon-assisted absorption in transition metal dichalcogenide heterostructures*](https://doi.org/10.1103/v3sr-lg47),  
-   **Physical Review B** **113**, 235306 (2026).
-
-3. **Y. Liu**, V. M. Aji,  
-   *Fluctuations of loop current order*,  
-   in preparation.
-
-4. R. Zhang, **Y. F. Liu**, T. Chen,  
-   [*Non-Hermiticity-induced quantum control of localization in quantum walks*](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.102.022218),  
-   **Physical Review A** **102**(2), 022218 (2020).
-
-</div> -->
-
-
+[More about my research](research.md)
 
 ---
-## Talks and Conferences
 
-1. **Y. Liu**, V. Aji,  
-   *Moiré electron-phonon coupling in vdW heterostructures*,  
-   QuVET Center Talk, October 9, 2025.
-   
-2. **Y. Liu**, R. Dawson, V. Aji,   
-   *Phonon Assisted Absorption: A Non-perturbative Approach*,  
-   QuVET Center Talk, April 3, 2025.  
-   [Slides](files/slides/quvet_2025.pdf)
+## Publications
 
-3. **Y. Liu**, V. M. Aji,  
-   *Fluctuations of loop current order*,  
-   **SMT 2025**, March 18, 2025.
+<div class="pub-list" markdown="1">
 
-4. **Y. Liu**, V. Aji,  
-   *Bond ordering in flux phases*,  
-   APS March Meeting 2024, March 5, 2024.   
-   [Slides](files/slides/bond_ordering_aps2024.pdf)
+1. **[Phonon-assisted absorption in transition metal dichalcogenide heterostructures](https://journals.aps.org/prb/abstract/10.1103/v3sr-lg47)**  
+   **Yifan Liu**, Robert Dawson, Nathaniel Gabor, Vivek Aji.  
+   June 2026, *Physical Review B* **113**, 235306.  
+   [arXiv:2602.02803](https://arxiv.org/abs/2602.02803) | DOI: [10.1103/v3sr-lg47](https://doi.org/10.1103/v3sr-lg47) | [Code](https://github.com/lyfstefan/phonon-assisted-absorption)
 
-5. V. Aji, **Y. Liu**, R. Dawson,  
-   *Phonon assisted absorption in Transition Metal Dichalcogenides heterostructures*,  
-   APS March Meeting 2024, March 5, 2024.
+2. **[Bond ordering in flux phases of interacting spinless fermions on the square lattice](https://journals.aps.org/prb/abstract/10.1103/3jqj-28q7)**  
+   **Yifan Liu**, Vivek Aji.  
+   January 2026, *Physical Review B* **113**, 045140.  
+   [arXiv:2402.09577](https://arxiv.org/abs/2402.09577) | DOI: [10.1103/3jqj-28q7](https://doi.org/10.1103/3jqj-28q7) | [Code](https://github.com/lyfstefan/bond-order-flux-phases)
+
+3. **[Non-Hermiticity-induced quantum control of localization in quantum walks](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.102.022218)**  
+   Rui Zhang, **Yifan Liu**, Tian Chen.  
+   August 2020, *Physical Review A* **102**, 022218.  
+   DOI: [10.1103/PhysRevA.102.022218](https://doi.org/10.1103/PhysRevA.102.022218) | [Code](https://github.com/lyfstefan/nonhermitian-quantum-walks)
+
+</div>
+
+---
+
+## Seminars, Schools, and Conferences
+
+<div class="talk-list" markdown="1">
+
+- **Moiré Electron-Phonon Coupling in Twisted Transition Metal Dichalcogenides.** Conference talk. APS Global Physics Summit 2026, Denver, CO. 16 March 2026.
+- **Moiré electron-phonon coupling in vdW heterostructures.** Seminar talk (online). Center for Quantum Vibronics in Energy and Time (QuVET). 9 October 2025.
+- **Phonon Assisted Absorption: A Non-perturbative Approach.** Seminar talk (online). Center for Quantum Vibronics in Energy and Time (QuVET). 3 April 2025. [Slides](files/slides/quvet_2025.pdf)
+- **Fluctuations of loop current order.** Conference talk. APS Global Physics Summit 2025, Anaheim, CA. 18 March 2025.
+- **Bond ordering in flux phases.** Conference talk. APS March Meeting 2024, Minneapolis, MN. 5 March 2024. [Slides](files/slides/bond_ordering_aps2024.pdf)
+- **Phonon assisted absorption in Transition Metal Dichalcogenides heterostructures.** Coauthored conference contribution. APS March Meeting 2024, Minneapolis, MN. 5 March 2024.
+- **Theory Winter School.** National High Magnetic Field Laboratory (online). January 2021.
+
+</div>
+
+---
+
+## Teaching
+
+I served as a teaching assistant at UC Riverside for quantum mechanics, graduate and undergraduate electromagnetism, introductory physics, and physics laboratories. In 2024, I received the Graduate Division's Outstanding Teaching Award and the Department of Physics and Astronomy's Outstanding Teaching Assistant Award.
+
+[Teaching experience and course materials](teaching.md)

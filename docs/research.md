@@ -1,6 +1,6 @@
 # Research
 
-My research is in theoretical condensed matter physics, with a focus on interaction-driven phenomena in quantum materials. I am particularly interested in moiré systems, electron-phonon coupling, strongly correlated electronic phases, and non-Hermitian effects in quantum systems.
+My research is in theoretical condensed matter physics. I use analytical models and numerical calculations to study electron–phonon interactions, optical response, correlated phases, and non-Hermitian quantum dynamics.
 
 
 ## Moiré materials and electron-phonon coupling
@@ -8,14 +8,14 @@ My research is in theoretical condensed matter physics, with a focus on interact
 <div class="research-feature">
   <div class="research-slider" id="slider-moire">
     <div class="slides">
-      <img src="../images/research/moire1.png" class="slide active" alt="Moiré 1">
-      <img src="../images/research/moire2.png" class="slide" alt="Moiré 2">
-      <img src="../images/research/moire3.png" class="slide" alt="Moiré 3">
-      <img src="../images/research/moire4.png" class="slide" alt="Moiré 4">
+      <img src="../images/research/moire1.png" class="slide active" alt="Moiré-materials research figure 1">
+      <img src="../images/research/moire2.png" class="slide" alt="Moiré-materials research figure 2">
+      <img src="../images/research/moire3.png" class="slide" alt="Moiré-materials research figure 3">
+      <img src="../images/research/moire4.png" class="slide" alt="Moiré-materials research figure 4">
     </div>
 
-    <button class="slider-btn prev" onclick="changeSlide('slider-moire', -1)">❮</button>
-    <button class="slider-btn next" onclick="changeSlide('slider-moire', 1)">❯</button>
+    <button class="slider-btn prev" aria-label="Previous moiré research figure" onclick="changeSlide('slider-moire', -1)">❮</button>
+    <button class="slider-btn next" aria-label="Next moiré research figure" onclick="changeSlide('slider-moire', 1)">❯</button>
 
     <div class="slider-dots">
       <span class="dot active" onclick="goToSlide('slider-moire', 0)"></span>
@@ -26,12 +26,16 @@ My research is in theoretical condensed matter physics, with a focus on interact
   </div>
 
   <div class="research-feature-text">
+    <h3>Phonon-assisted absorption</h3>
     <p>
-      A central part of my research concerns moiré materials and van der Waals heterostructures,
-      especially twisted bilayer systems and transition metal dichalcogenide heterostructures.
-      I study how lattice degrees of freedom couple to electronic states, and how electron-phonon
-      interactions shape optical response, excitation processes, and correlated phases in
-      low-dimensional materials.
+      I derived finite-temperature absorption spectra for TMD heterostructures using a nonperturbative polaron approach. Including interband electron–phonon coupling improves fits to the relative intensities of published photocurrent peaks.
+    </p>
+    <p>
+      <a href="https://doi.org/10.1103/v3sr-lg47">Paper</a> · <a href="https://arxiv.org/abs/2602.02803">arXiv</a> · <a href="https://github.com/lyfstefan/phonon-assisted-absorption">Code</a>
+    </p>
+    <h3>Moiré electron–phonon coupling</h3>
+    <p>
+      I derived electron–phonon coupling in relaxed twisted TMD homobilayers using an existing continuum model. I identified low-energy moiré phonons with the largest bare coupling matrix elements and quantified how the coupling strength depends on twist angle and Fermi energy.
     </p>
   </div>
 </div>
@@ -41,13 +45,13 @@ My research is in theoretical condensed matter physics, with a focus on interact
 <div class="research-feature">
   <div class="research-slider" id="slider-correlated">
     <div class="slides">
-      <img src="../images/research/correlated1.png" class="slide active" alt="Correlated 1">
-      <img src="../images/research/correlated2.png" class="slide" alt="Correlated 2">
-      <img src="../images/research/correlated3.png" class="slide" alt="Correlated 3">
+      <img src="../images/research/correlated1.png" class="slide active" alt="Correlated-phases research figure 1">
+      <img src="../images/research/correlated2.png" class="slide" alt="Correlated-phases research figure 2">
+      <img src="../images/research/correlated3.png" class="slide" alt="Correlated-phases research figure 3">
     </div>
 
-    <button class="slider-btn prev" onclick="changeSlide('slider-correlated', -1)">❮</button>
-    <button class="slider-btn next" onclick="changeSlide('slider-correlated', 1)">❯</button>
+    <button class="slider-btn prev" aria-label="Previous correlated-phases research figure" onclick="changeSlide('slider-correlated', -1)">❮</button>
+    <button class="slider-btn next" aria-label="Next correlated-phases research figure" onclick="changeSlide('slider-correlated', 1)">❯</button>
 
     <div class="slider-dots">
       <span class="dot active" onclick="goToSlide('slider-correlated', 0)"></span>
@@ -57,15 +61,22 @@ My research is in theoretical condensed matter physics, with a focus on interact
   </div>
 
   <div class="research-feature-text">
+    <h3>Bond ordering in flux phases</h3>
     <p>
-      I also work on interaction-driven ordering in lattice models of correlated electrons.
-      My recent work includes bond ordering in flux phases, loop current fluctuations,
-      and related broken-symmetry states. More broadly, I am interested in how interactions
-      generate competing ordered phases and how these phases can be characterized theoretically.
+      I mapped the mean-field phase diagram within the loop-current subspace for interacting spinless fermions on a square lattice. Bond ordering distinguishes states with the same flux pattern.
+    </p>
+    <p>
+      <a href="https://doi.org/10.1103/3jqj-28q7">Paper</a> · <a href="https://arxiv.org/abs/2402.09577">arXiv</a> · <a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a>
+    </p>
+    <h3>Loop-current fluctuations</h3>
+    <p>
+      I developed a large-N Yukawa-SYK model of loop-current fluctuations. The analysis gives Fermi-liquid-like self-energy corrections when bosonic momentum dominates frequency and marginal behavior in the opposite limit.
     </p>
   </div>
 </div>
 
 ## Non-Hermitian quantum systems
 
-Another direction of my research is non-Hermitian physics. In this context, I study how non-Hermitian structure modifies localization, dynamics, and quantum control in model systems, and how these effects can lead to qualitatively new physical behavior beyond conventional Hermitian settings.
+During my undergraduate research with Prof. Tian Chen at Beijing Institute of Technology, I studied how gain and loss, parity-time symmetry breaking, and a phase defect affect localization in non-Hermitian quantum walks.
+
+[Paper](https://doi.org/10.1103/PhysRevA.102.022218) · [Code](https://github.com/lyfstefan/nonhermitian-quantum-walks)
