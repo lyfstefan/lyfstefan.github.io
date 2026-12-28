@@ -2,129 +2,195 @@
 
 My research is in theoretical condensed matter physics, with a focus on interaction-driven phenomena in quantum materials. I am particularly interested in moiré systems, electron-phonon coupling, strongly correlated electronic phases, and non-Hermitian effects in quantum systems.
 
+<div class="research-projects" markdown="1">
 
-## Moiré materials and electron-phonon coupling
+<section class="research-feature" markdown="1">
 
-<div class="research-feature">
-  <div class="research-slider" id="slider-moire">
-    <div class="slides">
-      <img src="../images/research/moire1.png" class="slide active" alt="Moiré 1">
-      <img src="../images/research/moire2.png" class="slide" alt="Moiré 2">
-      <img src="../images/research/moire3.png" class="slide" alt="Moiré 3">
-      <img src="../images/research/moire4.png" class="slide" alt="Moiré 4">
-    </div>
-
-    <button class="slider-btn prev" onclick="changeSlide('slider-moire', -1)">❮</button>
-    <button class="slider-btn next" onclick="changeSlide('slider-moire', 1)">❯</button>
-
-    <div class="slider-dots">
-      <span class="dot active" onclick="goToSlide('slider-moire', 0)"></span>
-      <span class="dot" onclick="goToSlide('slider-moire', 1)"></span>
-      <span class="dot" onclick="goToSlide('slider-moire', 2)"></span>
-      <span class="dot" onclick="goToSlide('slider-moire', 3)"></span>
-    </div>
+<div class="research-slider" id="slider-absorption" role="group" aria-label="Phonon-assisted absorption figures">
+  <div class="slides" aria-live="polite">
+    <a class="slide active" href="../images/research/phonon-temperature-spectra.png" target="_blank" rel="noopener"><img src="../images/research/phonon-temperature-spectra.png" alt="Absorption spectra at four temperatures for models with and without interband coupling"></a>
+    <a class="slide" href="../images/research/moire4.png" target="_blank" rel="noopener"><img src="../images/research/moire4.png" alt="Electron–hole propagator and self-energy diagrams" loading="lazy"></a>
   </div>
-
-  <div class="research-feature-text">
-    <p>
-      A central part of my research concerns moiré materials and van der Waals heterostructures,
-      especially twisted bilayer systems and transition metal dichalcogenide heterostructures.
-      I study how lattice degrees of freedom couple to electronic states, and how electron-phonon
-      interactions shape optical response, excitation processes, and correlated phases in
-      low-dimensional materials.
-    </p>
+  <div class="slider-dots">
+    <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-absorption', -1)">‹</button>
+    <button class="dot active" aria-label="Figure 1 of 2" onclick="goToSlide('slider-absorption', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 2" onclick="goToSlide('slider-absorption', 1)"></button>
+    <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-absorption', 1)">›</button>
   </div>
 </div>
 
-## Strongly correlated phases and ordering phenomena
+<div class="research-feature-text" markdown="1">
 
-<div class="research-feature">
-  <div class="research-slider" id="slider-correlated">
-    <div class="slides">
-      <img src="../images/research/correlated1.png" class="slide active" alt="Correlated 1">
-      <img src="../images/research/correlated2.png" class="slide" alt="Correlated 2">
-      <img src="../images/research/correlated3.png" class="slide" alt="Correlated 3">
-    </div>
+## Phonon-assisted absorption {#phonon-assisted-absorption}
 
-    <button class="slider-btn prev" onclick="changeSlide('slider-correlated', -1)">❮</button>
-    <button class="slider-btn next" onclick="changeSlide('slider-correlated', 1)">❯</button>
+I used a nonperturbative polaron approach to calculate absorption spectra in WSe₂/MoSe₂ heterostructures at finite temperature. Including interband electron–phonon coupling improved the fit to the relative intensities of the photocurrent peaks.
 
-    <div class="slider-dots">
-      <span class="dot active" onclick="goToSlide('slider-correlated', 0)"></span>
-      <span class="dot" onclick="goToSlide('slider-correlated', 1)"></span>
-      <span class="dot" onclick="goToSlide('slider-correlated', 2)"></span>
-    </div>
+<div class="project-links"><a href="https://doi.org/10.1103/v3sr-lg47">Paper</a> <span aria-hidden="true">|</span> <a href="https://github.com/lyfstefan/phonon-assisted-absorption">Code</a></div>
+
+</div>
+
+</section>
+
+<section class="research-feature" markdown="1">
+
+<div class="research-slider" id="slider-moire" role="group" aria-label="Moiré electron–phonon coupling figures">
+  <div class="slides" aria-live="polite">
+    <a class="slide active" href="../images/research/moire2.png" target="_blank" rel="noopener"><img src="../images/research/moire2.png" alt="MM, XM and MX stacking regions in a twisted TMD bilayer" loading="lazy"></a>
+    <a class="slide" href="../images/research/moire1.png" target="_blank" rel="noopener"><img src="../images/research/moire1.png" alt="Moiré unit cell and stacking regions in twisted bilayer graphene" loading="lazy"></a>
+    <a class="slide" href="../images/research/moire3.png" target="_blank" rel="noopener"><img src="../images/research/moire3.png" alt="Spatial variation across a moiré superlattice" loading="lazy"></a>
   </div>
-
-  <div class="research-feature-text">
-    <p>
-      I also work on interaction-driven ordering in lattice models of correlated electrons.
-      My recent work includes bond ordering in flux phases, loop current fluctuations,
-      and related broken-symmetry states. More broadly, I am interested in how interactions
-      generate competing ordered phases and how these phases can be characterized theoretically.
-    </p>
+  <div class="slider-dots">
+    <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-moire', -1)">‹</button>
+    <button class="dot active" aria-label="Figure 1 of 3" onclick="goToSlide('slider-moire', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 3" onclick="goToSlide('slider-moire', 1)"></button>
+    <button class="dot" aria-label="Figure 3 of 3" onclick="goToSlide('slider-moire', 2)"></button>
+    <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-moire', 1)">›</button>
   </div>
 </div>
 
-## Non-Hermitian quantum systems
+<div class="research-feature-text" markdown="1">
 
-Another direction of my research is non-Hermitian physics. In this context, I study how non-Hermitian structure modifies localization, dynamics, and quantum control in model systems, and how these effects can lead to qualitatively new physical behavior beyond conventional Hermitian settings.
+## Moiré electron–phonon coupling {#moire-materials-and-electron-phonon-coupling}
 
-## Selected calculations
+I derived the electron–phonon coupling from a continuum model of relaxed, twisted TMD homobilayers. I identified strongly coupled low-energy moiré phonons and calculated how the coupling strength varies with twist angle and Fermi energy.
 
-Numerical examples from my research code. Each figure links to the full-size image.
+</div>
 
-<div class="research-project-figures">
-  <figure>
-    <a href="../images/research/phonon-temperature-spectra.png"><img src="../images/research/phonon-temperature-spectra.png" alt="Phonon-assisted absorption: Temperature dependence of exciton–phonon absorption spectra." width="951" height="951" loading="lazy"></a>
-    <figcaption><strong>Phonon-assisted absorption</strong><br>Temperature dependence of exciton–phonon absorption spectra.<br><a href="https://github.com/lyfstefan/phonon-assisted-absorption">Code</a></figcaption>
-  </figure>
-  <figure>
-    <a href="../images/research/bond-order-phase-regions.png"><img src="../images/research/bond-order-phase-regions.png" alt="Bond ordering in flux phases: Phase regions within two loop-current ansätze." width="1044" height="626" loading="lazy"></a>
-    <figcaption><strong>Bond ordering in flux phases</strong><br>Phase regions within two loop-current ansätze.<br><a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></figcaption>
-  </figure>
-  <figure>
-    <a href="../images/research/bond-order-comparison.png"><img src="../images/research/bond-order-comparison.png" alt="Bond ordering in flux phases: Current strength, bond ordering, and square-plaquette flux." width="1064" height="1489" loading="lazy"></a>
-    <figcaption><strong>Bond ordering in flux phases</strong><br>Current strength, bond ordering, and square-plaquette flux.<br><a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></figcaption>
-  </figure>
-  <figure>
-    <a href="../images/research/quantum-walk-localization.png"><img src="../images/research/quantum-walk-localization.png" alt="Non-Hermitian quantum walks: Localized eigenstates and normalized time evolution in the partially broken regime." width="1228" height="1228" loading="lazy"></a>
-    <figcaption><strong>Non-Hermitian quantum walks</strong><br>Localized eigenstates and normalized time evolution in the partially broken regime.<br><a href="https://github.com/lyfstefan/nonhermitian-quantum-walks">Code</a></figcaption>
-  </figure>
-  <figure>
-    <a href="../images/research/affleck-phase-diagram.png"><img src="../images/research/affleck-phase-diagram.png" alt="Affleck mean-field flux model: Phase regions in a separate model with four complex bond parameters." width="547" height="610" loading="lazy"></a>
-    <figcaption><strong>Affleck mean-field flux model</strong><br>Phase regions in a separate model with four complex bond parameters.<br><a href="https://github.com/lyfstefan/1988_Affleck">Code</a></figcaption>
-  </figure>
+</section>
+
+<section class="research-feature" markdown="1">
+
+<div class="research-slider" id="slider-correlated" role="group" aria-label="Bond order and loop currents figures">
+  <div class="slides" aria-live="polite">
+    <a class="slide active" href="../images/research/bond-order-phase-regions.png" target="_blank" rel="noopener"><img src="../images/research/bond-order-phase-regions.png" alt="Mean-field phases within two loop-current ansätze, with and without a zero-flux constraint" loading="lazy"></a>
+    <a class="slide" href="../images/research/bond-order-comparison.png" target="_blank" rel="noopener"><img src="../images/research/bond-order-comparison.png" alt="Current strength, bond order and square-plaquette flux in the two calculations" loading="lazy"></a>
+    <a class="slide" href="../images/research/correlated1.png" target="_blank" rel="noopener"><img src="../images/research/correlated1.png" alt="Circulating currents on a square lattice and two plaquette flux patterns" loading="lazy"></a>
+    <a class="slide" href="../images/research/correlated2.png" target="_blank" rel="noopener"><img src="../images/research/correlated2.png" alt="Bond currents and flux patterns across the mean-field phase diagram" loading="lazy"></a>
+    <a class="slide" href="../images/research/correlated3.png" target="_blank" rel="noopener"><img src="../images/research/correlated3.png" alt="Bond currents and flux patterns in the zero-flux subspace" loading="lazy"></a>
+  </div>
+  <div class="slider-dots">
+    <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-correlated', -1)">‹</button>
+    <button class="dot active" aria-label="Figure 1 of 5" onclick="goToSlide('slider-correlated', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 5" onclick="goToSlide('slider-correlated', 1)"></button>
+    <button class="dot" aria-label="Figure 3 of 5" onclick="goToSlide('slider-correlated', 2)"></button>
+    <button class="dot" aria-label="Figure 4 of 5" onclick="goToSlide('slider-correlated', 3)"></button>
+    <button class="dot" aria-label="Figure 5 of 5" onclick="goToSlide('slider-correlated', 4)"></button>
+    <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-correlated', 1)">›</button>
+  </div>
+</div>
+
+<div class="research-feature-text" markdown="1">
+
+## Bond order and loop currents {#strongly-correlated-phases-and-ordering-phenomena}
+
+On a square lattice, distinct patterns of bond order can produce the same flux pattern. I mapped these states within the loop-current subspace using mean-field theory. In related work, I study loop-current fluctuations with a large-<em>N</em> Yukawa–SYK model.
+
+<div class="project-links"><a href="https://doi.org/10.1103/3jqj-28q7">Paper</a> <span aria-hidden="true">|</span> <a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></div>
+
+</div>
+
+</section>
+
+<section class="research-feature" markdown="1">
+
+<a class="project-image" href="../images/research/quantum-walk-localization.png" target="_blank" rel="noopener"><img src="../images/research/quantum-walk-localization.png" alt="Defect-localized states and normalized time evolution in two quantum walks with partially broken parity–time symmetry" loading="lazy"></a>
+
+<div class="research-feature-text" markdown="1">
+
+## Non-Hermitian quantum walks {#non-hermitian-quantum-systems}
+
+I studied how gain and loss affect localization near a phase defect in two discrete-time quantum walks. I compared the spatial profiles of localized eigenstates with the probability distribution of a walker as it evolved over time.
+
+<div class="project-links"><a href="https://doi.org/10.1103/PhysRevA.102.022218">Paper</a> <span aria-hidden="true">|</span> <a href="https://github.com/lyfstefan/nonhermitian-quantum-walks">Code</a></div>
+
+</div>
+
+</section>
+
+<section class="research-feature" markdown="1">
+
+<a class="project-image" href="../images/research/affleck-phase-diagram.png" target="_blank" rel="noopener"><img src="../images/research/affleck-phase-diagram.png" alt="Mean-field phases as a function of filling and hopping strength at fixed hopping ratio" loading="lazy"></a>
+
+<div class="research-feature-text" markdown="1">
+
+## Affleck mean-field flux model {#affleck-mean-field-flux-model}
+
+In this square-lattice model, four complex bond parameters describe the hopping amplitudes and phases. I varied the filling and hopping strength to compare uniform, flux, kite, Peierls and stripe configurations.
+
+<div class="project-links"><a href="https://github.com/lyfstefan/1988_Affleck">Code</a></div>
+
+</div>
+
+</section>
+
 </div>
 
 <style>
-.research-project-figures {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-  margin: 1.5rem 0;
-}
-.research-project-figures figure {
+.research-projects .research-feature {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(1.4rem, 4vw, 2.6rem);
   margin: 0;
-  padding: 0.8rem;
-  border: 1px solid #e1e5eb;
-  border-radius: 8px;
+  padding: 1.65rem 0;
 }
-.research-project-figures img {
+.research-projects .research-feature + .research-feature {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.research-projects .research-feature-text h2 {
+  margin: 0 0 .65rem;
+  font-weight: 600;
+  font-size: 1.36em;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.research-projects .research-feature-text p { margin: 0; line-height: 1.65; }
+.project-links { margin-top: .7rem; font-weight: 500; }
+.project-links span { margin: 0 .35rem; color: var(--md-default-fg-color--lighter); }
+.research-projects .project-image, .research-projects .research-slider {
   display: block;
   width: 100%;
-  height: 20rem;
+  max-width: 330px;
+  justify-self: center;
+}
+.research-projects img {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  background: #fff;
+  cursor: zoom-in;
 }
-.research-project-figures figcaption {
-  margin-top: 0.75rem;
-  font-size: 0.8rem;
-  line-height: 1.6;
+.research-projects .project-image img { height: auto; max-height: 310px; }
+.research-projects .slides { aspect-ratio: 1.12; border-radius: 0; }
+.research-projects .slide:not(.active) { visibility: hidden; }
+.research-projects .slider-dots { margin-top: .25rem; gap: 0; align-items: center; }
+.research-projects .slider-btn {
+  position: static;
+  transform: none;
+  background: none;
+  color: var(--md-default-fg-color--light);
+  line-height: 1;
+  font-size: 1.25rem;
 }
-@media (max-width: 800px) {
-  .research-project-figures {
+.research-projects .slider-dots .dot { width: 25px; height: 36px; background: none; }
+.research-projects .dot::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: auto;
+  background: #c1c5ce;
+}
+.research-projects .dot.active::before,
+.research-projects .dot:hover::before { background: var(--md-typeset-a-color); }
+.research-projects .slider-btn:hover { color: var(--md-typeset-a-color); }
+.research-projects :focus-visible { outline: 2px solid var(--md-typeset-a-color); }
+@media (max-width: 720px) {
+  .research-projects .research-feature {
     grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.4rem 0;
   }
+  .research-projects .slider-dots .dot { width: 32px; height: 42px; }
 }
 </style>
