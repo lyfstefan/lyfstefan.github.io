@@ -36,14 +36,12 @@ I used a nonperturbative polaron approach to calculate absorption spectra in WSe
 <div class="research-slider" id="slider-moire" role="group" aria-label="Moiré electron–phonon coupling figures">
   <div class="slides" aria-live="polite">
     <a class="slide active" href="../images/research/moire2.png" target="_blank" rel="noopener"><img src="../images/research/moire2.png" alt="MM, XM and MX stacking regions in a twisted TMD bilayer" loading="lazy"></a>
-    <a class="slide" href="../images/research/moire1.png" target="_blank" rel="noopener"><img src="../images/research/moire1.png" alt="Moiré unit cell and stacking regions in twisted bilayer graphene" loading="lazy"></a>
-    <a class="slide" href="../images/research/moire3.png" target="_blank" rel="noopener"><img src="../images/research/moire3.png" alt="Spatial variation across a moiré superlattice" loading="lazy"></a>
+    <a class="slide" href="../images/research/moire-lattice-motion.png" target="_blank" rel="noopener"><img src="../images/research/moire-lattice-motion.png" alt="In-plane and out-of-plane lattice motion in a TMD bilayer and the effect of a rigid tilt on local stacking" loading="lazy"></a>
   </div>
   <div class="slider-dots">
     <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-moire', -1)">‹</button>
-    <button class="dot active" aria-label="Figure 1 of 3" onclick="goToSlide('slider-moire', 0)"></button>
-    <button class="dot" aria-label="Figure 2 of 3" onclick="goToSlide('slider-moire', 1)"></button>
-    <button class="dot" aria-label="Figure 3 of 3" onclick="goToSlide('slider-moire', 2)"></button>
+    <button class="dot active" aria-label="Figure 1 of 2" onclick="goToSlide('slider-moire', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 2" onclick="goToSlide('slider-moire', 1)"></button>
     <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-moire', 1)">›</button>
   </div>
 </div>
