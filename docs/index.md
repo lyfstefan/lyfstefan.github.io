@@ -18,8 +18,8 @@
   </div>
 </div>
 
-<div class="profile-links" markdown="1">
-[:material-email: Email](mailto:yliu545@ucr.edu) | [:material-school: Google Scholar](https://scholar.google.com/citations?user=mXwRRVQAAAAJ) | [:fontawesome-brands-github: GitHub](https://github.com/lyfstefan) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0003-1453-9851) | [:material-file-document-outline: CV](cv.md)
+<div class="homepage-links" markdown="1">
+[:material-email: Email](mailto:yliu545@ucr.edu) | [:material-school: Google Scholar](https://scholar.google.com/citations?user=mXwRRVQAAAAJ) | [:fontawesome-brands-github: GitHub](https://github.com/lyfstefan) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0003-1453-9851) | [:material-file-document-outline: CV](files/Yifan_Liu_CV.pdf)
 </div>
 
 ---
@@ -39,7 +39,7 @@
 
 ## Publications
 
-<div class="pub-list" markdown="1">
+<div class="pub-list homepage-publications" markdown="1">
 
 1. **[Phonon-assisted absorption in transition metal dichalcogenide heterostructures](https://journals.aps.org/prb/abstract/10.1103/v3sr-lg47)**  
    **Yifan Liu**, Robert Dawson, Nathaniel Gabor, Vivek Aji.  
@@ -62,7 +62,7 @@
 
 ## Seminars, Schools, and Conferences
 
-<div class="talk-list" markdown="1">
+<div class="homepage-talk-list" markdown="1">
 
 - **Moiré Electron-Phonon Coupling in Twisted Transition Metal Dichalcogenides.** Conference talk. APS Global Physics Summit 2026, Denver, CO. 16 March 2026.
 - **Moiré electron-phonon coupling in vdW heterostructures.** Seminar talk (online). Center for Quantum Vibronics in Energy and Time (QuVET). 9 October 2025.
@@ -73,3 +73,19 @@
 - **Theory Winter School.** National High Magnetic Field Laboratory (online). January 2021.
 
 </div>
+
+<style>
+.homepage-links {
+  margin-top: 1.25rem;
+  line-height: 2;
+}
+.homepage-links a {
+  white-space: nowrap;
+}
+.homepage-publications a {
+  overflow-wrap: anywhere;
+}
+.homepage-talk-list li {
+  margin-bottom: 0.85rem;
+}
+</style>

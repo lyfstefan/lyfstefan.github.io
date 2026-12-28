@@ -219,37 +219,3 @@
     grid-template-columns: 1fr;
   }
 }
-
-/* CV-aligned profile and publication details. */
-.profile-links {
-  margin-top: 1.25rem;
-  line-height: 2;
-}
-
-.profile-links a {
-  white-space: nowrap;
-}
-
-.pub-list a {
-  overflow-wrap: anywhere;
-}
-
-.talk-list li {
-  margin-bottom: 0.85rem;
-}
-
-.cv-preview {
-  display: block;
-  width: 100%;
-  height: 80vh;
-  min-height: 32rem;
-  margin-top: 1.5rem;
-  border: 1px solid #e1e5eb;
-  border-radius: 8px;
-}
-
-@media (max-width: 600px) {
-  .cv-preview {
-    min-height: 24rem;
-  }
-}

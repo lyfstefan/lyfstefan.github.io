@@ -1,5 +1,4 @@
 site_name: Yifan Liu
-site_description: Theoretical condensed matter physics — electron–phonon interactions, moiré materials, and correlated phases.
 site_url: https://lyfstefan.github.io/
 
 theme:
@@ -18,12 +17,12 @@ extra_css:
 
 nav:
   - Home: index.md
+  - Contact: contact.md
   - Research: research.md
   - Publications: publications.md
-  - Teaching: teaching.md
   - Notes: notes.md
-  - CV: cv.md
-  - Contact: contact.md
+  - Teaching: teaching.md
+  # - CV: cv.md
 
 markdown_extensions:
   - attr_list
