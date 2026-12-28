@@ -37,13 +37,16 @@ I derived the electron–phonon coupling from a continuum model of relaxed, twis
 
 <div class="research-slider" id="slider-absorption" role="group" aria-label="Phonon-assisted absorption figures">
   <div class="slides" aria-live="polite">
-    <a class="slide active" href="../images/research/phonon-model-fits.png" target="_blank" rel="noopener"><img src="../images/research/phonon-model-fits.png" alt="Figure 6. Measured data (black dots) and fits (red curves) for Model I without interband coupling and Model II with interband coupling"></a>
-    <a class="slide" href="../images/research/moire4.png" target="_blank" rel="noopener"><img src="../images/research/moire4.png" alt="Electron–hole propagator and self-energy diagrams" loading="lazy"></a>
+    <a class="slide active" href="../images/research/phonon-device.png" target="_blank" rel="noopener"><img src="../images/research/phonon-device.png" alt="Figure 1. Interlayer excitons and the WSe₂/MoSe₂ device with a graphene gate and electrical contacts"></a>
+    <a class="slide" href="../images/research/phonon-scattering.png" target="_blank" rel="noopener"><img src="../images/research/phonon-scattering.png" alt="Figure 4. Intraband and interband phonon-assisted scattering in WSe₂/MoSe₂" loading="lazy"></a>
+    <a class="slide" href="../images/research/phonon-model-fits.png" target="_blank" rel="noopener"><img src="../images/research/phonon-model-fits.png" alt="Figure 6. Measured data (black dots) and fits (red curves) for Model I without interband coupling and Model II with interband coupling" loading="lazy"></a>
   </div>
+  <div class="device-credit">Source: <a href="https://doi.org/10.1021/acs.nanolett.2c00944">Barati et al., <em>Nano Letters</em> (2022)</a></div>
   <div class="slider-dots">
     <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-absorption', -1)">‹</button>
-    <button class="dot active" aria-label="Figure 1 of 2" onclick="goToSlide('slider-absorption', 0)"></button>
-    <button class="dot" aria-label="Figure 2 of 2" onclick="goToSlide('slider-absorption', 1)"></button>
+    <button class="dot active" aria-label="Figure 1 of 3" onclick="goToSlide('slider-absorption', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 3" onclick="goToSlide('slider-absorption', 1)"></button>
+    <button class="dot" aria-label="Figure 3 of 3" onclick="goToSlide('slider-absorption', 2)"></button>
     <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-absorption', 1)">›</button>
   </div>
 </div>
@@ -163,6 +166,9 @@ In this square-lattice model, four complex bond parameters describe the hopping 
 }
 .research-projects .project-image img { height: auto; max-height: 310px; }
 .research-projects .slides { aspect-ratio: 1.12; border-radius: 0; }
+#slider-absorption .slides { aspect-ratio: 2.15; }
+#slider-absorption .device-credit { text-align: center; font-size: .65rem; }
+#slider-absorption:not(:has(.slide:first-child.active)) .device-credit { visibility: hidden; }
 .research-projects .slide:not(.active) { visibility: hidden; }
 .research-projects .slider-dots { margin-top: .25rem; gap: 0; align-items: center; }
 .research-projects .slider-btn {
