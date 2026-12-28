@@ -9,14 +9,16 @@ My research is in theoretical condensed matter physics, with a focus on interact
 <div class="research-slider" id="slider-moire" role="group" aria-label="Moiré electron–phonon coupling figures">
   <div class="slides" aria-live="polite">
     <a class="slide active" href="../images/research/moire3.png" target="_blank" rel="noopener"><img src="../images/research/moire3.png" alt="Spatial variation across a moiré superlattice"></a>
+    <a class="slide" href="../images/research/moire-registry-mbz.png" target="_blank" rel="noopener"><img src="../images/research/moire-registry-mbz.png" alt="MM, MX and XM stacking registries in a twisted TMD bilayer and the moiré Brillouin zone (mBZ)" loading="lazy"></a>
     <a class="slide" href="../images/research/moire-wse2-relaxation.png" target="_blank" rel="noopener"><img src="../images/research/moire-wse2-relaxation.png" alt="Relaxed shear field, interlayer distance and top-layer pseudomagnetic field in hBN-encapsulated twisted WSe₂ at four twist angles" loading="lazy"></a>
     <a class="slide" href="../images/research/moire-screening-feynman.png" target="_blank" rel="noopener"><img src="../images/research/moire-screening-feynman.png" alt="Feynman diagrams for screening of the electron–phonon vertex and Coulomb interaction in the random-phase approximation" loading="lazy"></a>
   </div>
   <div class="slider-dots">
     <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-moire', -1)">‹</button>
-    <button class="dot active" aria-label="Figure 1 of 3" onclick="goToSlide('slider-moire', 0)"></button>
-    <button class="dot" aria-label="Figure 2 of 3" onclick="goToSlide('slider-moire', 1)"></button>
-    <button class="dot" aria-label="Figure 3 of 3" onclick="goToSlide('slider-moire', 2)"></button>
+    <button class="dot active" aria-label="Figure 1 of 4" onclick="goToSlide('slider-moire', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 4" onclick="goToSlide('slider-moire', 1)"></button>
+    <button class="dot" aria-label="Figure 3 of 4" onclick="goToSlide('slider-moire', 2)"></button>
+    <button class="dot" aria-label="Figure 4 of 4" onclick="goToSlide('slider-moire', 3)"></button>
     <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-moire', 1)">›</button>
   </div>
 </div>
