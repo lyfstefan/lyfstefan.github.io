@@ -82,6 +82,9 @@
 .homepage-links a {
   white-space: nowrap;
 }
+.homepage-links .twemoji {
+  color: #212121;
+}
 .homepage-publications a {
   overflow-wrap: anywhere;
 }

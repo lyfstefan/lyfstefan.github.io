@@ -69,3 +69,62 @@ My research is in theoretical condensed matter physics, with a focus on interact
 ## Non-Hermitian quantum systems
 
 Another direction of my research is non-Hermitian physics. In this context, I study how non-Hermitian structure modifies localization, dynamics, and quantum control in model systems, and how these effects can lead to qualitatively new physical behavior beyond conventional Hermitian settings.
+
+## Selected calculations
+
+Numerical examples from my research code. Each figure links to the full-size image.
+
+<div class="research-project-figures">
+  <figure>
+    <a href="../images/research/phonon-temperature-spectra.png"><img src="../images/research/phonon-temperature-spectra.png" alt="Phonon-assisted absorption: Temperature dependence of exciton–phonon absorption spectra." width="951" height="951" loading="lazy"></a>
+    <figcaption><strong>Phonon-assisted absorption</strong><br>Temperature dependence of exciton–phonon absorption spectra.<br><a href="https://github.com/lyfstefan/phonon-assisted-absorption">Code</a></figcaption>
+  </figure>
+  <figure>
+    <a href="../images/research/bond-order-phase-regions.png"><img src="../images/research/bond-order-phase-regions.png" alt="Bond ordering in flux phases: Phase regions within two loop-current ansätze." width="1044" height="626" loading="lazy"></a>
+    <figcaption><strong>Bond ordering in flux phases</strong><br>Phase regions within two loop-current ansätze.<br><a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></figcaption>
+  </figure>
+  <figure>
+    <a href="../images/research/bond-order-comparison.png"><img src="../images/research/bond-order-comparison.png" alt="Bond ordering in flux phases: Current strength, bond ordering, and square-plaquette flux." width="1064" height="1489" loading="lazy"></a>
+    <figcaption><strong>Bond ordering in flux phases</strong><br>Current strength, bond ordering, and square-plaquette flux.<br><a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></figcaption>
+  </figure>
+  <figure>
+    <a href="../images/research/quantum-walk-localization.png"><img src="../images/research/quantum-walk-localization.png" alt="Non-Hermitian quantum walks: Localized eigenstates and normalized time evolution in the partially broken regime." width="1228" height="1228" loading="lazy"></a>
+    <figcaption><strong>Non-Hermitian quantum walks</strong><br>Localized eigenstates and normalized time evolution in the partially broken regime.<br><a href="https://github.com/lyfstefan/nonhermitian-quantum-walks">Code</a></figcaption>
+  </figure>
+  <figure>
+    <a href="../images/research/affleck-phase-diagram.png"><img src="../images/research/affleck-phase-diagram.png" alt="Affleck mean-field flux model: Phase regions in a separate model with four complex bond parameters." width="547" height="610" loading="lazy"></a>
+    <figcaption><strong>Affleck mean-field flux model</strong><br>Phase regions in a separate model with four complex bond parameters.<br><a href="https://github.com/lyfstefan/1988_Affleck">Code</a></figcaption>
+  </figure>
+</div>
+
+<style>
+.research-project-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+.research-project-figures figure {
+  margin: 0;
+  padding: 0.8rem;
+  border: 1px solid #e1e5eb;
+  border-radius: 8px;
+}
+.research-project-figures img {
+  display: block;
+  width: 100%;
+  height: 20rem;
+  object-fit: contain;
+  background: #fff;
+}
+.research-project-figures figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+@media (max-width: 800px) {
+  .research-project-figures {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
