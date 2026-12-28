@@ -35,7 +35,7 @@ I derived the electron–phonon coupling from a continuum model of relaxed, twis
 
 <div class="research-slider" id="slider-absorption" role="group" aria-label="Phonon-assisted absorption figures">
   <div class="slides" aria-live="polite">
-    <a class="slide active" href="../images/research/phonon-temperature-spectra.png" target="_blank" rel="noopener"><img src="../images/research/phonon-temperature-spectra.png" alt="Absorption spectra at four temperatures for models with and without interband coupling"></a>
+    <a class="slide active" href="../images/research/phonon-model-fits.png" target="_blank" rel="noopener"><img src="../images/research/phonon-model-fits.png" alt="Figure 6. Measured data (black dots) and fits (red curves) for Model I without interband coupling and Model II with interband coupling"></a>
     <a class="slide" href="../images/research/moire4.png" target="_blank" rel="noopener"><img src="../images/research/moire4.png" alt="Electron–hole propagator and self-energy diagrams" loading="lazy"></a>
   </div>
   <div class="slider-dots">
