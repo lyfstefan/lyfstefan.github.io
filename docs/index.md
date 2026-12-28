@@ -73,11 +73,3 @@
 - **Theory Winter School.** National High Magnetic Field Laboratory (online). January 2021.
 
 </div>
-
----
-
-## Teaching
-
-I served as a teaching assistant at UC Riverside for quantum mechanics, graduate and undergraduate electromagnetism, introductory physics, and physics laboratories. In 2024, I received the Graduate Division's Outstanding Teaching Award and the Department of Physics and Astronomy's Outstanding Teaching Assistant Award.
-
-[Teaching experience and course materials](teaching.md)
