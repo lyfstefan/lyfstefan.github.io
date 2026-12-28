@@ -6,6 +6,35 @@ My research is in theoretical condensed matter physics, with a focus on interact
 
 <section class="research-feature" markdown="1">
 
+<div class="research-slider" id="slider-moire" role="group" aria-label="Moiré electron–phonon coupling figures">
+  <div class="slides" aria-live="polite">
+    <a class="slide active" href="../images/research/moire3.png" target="_blank" rel="noopener"><img src="../images/research/moire3.png" alt="Spatial variation across a moiré superlattice"></a>
+    <a class="slide" href="../images/research/moire-wse2-relaxation.png" target="_blank" rel="noopener"><img src="../images/research/moire-wse2-relaxation.png" alt="Relaxed shear field, interlayer distance and top-layer pseudomagnetic field in hBN-encapsulated twisted WSe₂ at four twist angles" loading="lazy"></a>
+    <a class="slide" href="../images/research/moire-lattice-motion.png" target="_blank" rel="noopener"><img src="../images/research/moire-lattice-motion.png" alt="In-plane and out-of-plane lattice motion in a TMD bilayer and the effect of a rigid tilt on local stacking" loading="lazy"></a>
+    <a class="slide" href="../images/research/moire-screening-feynman.png" target="_blank" rel="noopener"><img src="../images/research/moire-screening-feynman.png" alt="Feynman diagrams for screening of the electron–phonon vertex and Coulomb interaction in the random-phase approximation" loading="lazy"></a>
+  </div>
+  <div class="slider-dots">
+    <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-moire', -1)">‹</button>
+    <button class="dot active" aria-label="Figure 1 of 4" onclick="goToSlide('slider-moire', 0)"></button>
+    <button class="dot" aria-label="Figure 2 of 4" onclick="goToSlide('slider-moire', 1)"></button>
+    <button class="dot" aria-label="Figure 3 of 4" onclick="goToSlide('slider-moire', 2)"></button>
+    <button class="dot" aria-label="Figure 4 of 4" onclick="goToSlide('slider-moire', 3)"></button>
+    <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-moire', 1)">›</button>
+  </div>
+</div>
+
+<div class="research-feature-text" markdown="1">
+
+## Moiré electron–phonon coupling {#moire-materials-and-electron-phonon-coupling}
+
+I derived the electron–phonon coupling from a continuum model of relaxed, twisted TMD homobilayers. I identified strongly coupled low-energy moiré phonons and calculated how the coupling strength varies with twist angle and Fermi energy.
+
+</div>
+
+</section>
+
+<section class="research-feature" markdown="1">
+
 <div class="research-slider" id="slider-absorption" role="group" aria-label="Phonon-assisted absorption figures">
   <div class="slides" aria-live="polite">
     <a class="slide active" href="../images/research/phonon-temperature-spectra.png" target="_blank" rel="noopener"><img src="../images/research/phonon-temperature-spectra.png" alt="Absorption spectra at four temperatures for models with and without interband coupling"></a>
@@ -26,31 +55,6 @@ My research is in theoretical condensed matter physics, with a focus on interact
 I used a nonperturbative polaron approach to calculate absorption spectra in WSe₂/MoSe₂ heterostructures at finite temperature. Including interband electron–phonon coupling improved the fit to the relative intensities of the photocurrent peaks.
 
 <div class="project-links"><a href="https://doi.org/10.1103/v3sr-lg47">Paper</a> <span aria-hidden="true">|</span> <a href="https://github.com/lyfstefan/phonon-assisted-absorption">Code</a></div>
-
-</div>
-
-</section>
-
-<section class="research-feature" markdown="1">
-
-<div class="research-slider" id="slider-moire" role="group" aria-label="Moiré electron–phonon coupling figures">
-  <div class="slides" aria-live="polite">
-    <a class="slide active" href="../images/research/moire2.png" target="_blank" rel="noopener"><img src="../images/research/moire2.png" alt="MM, XM and MX stacking regions in a twisted TMD bilayer" loading="lazy"></a>
-    <a class="slide" href="../images/research/moire-lattice-motion.png" target="_blank" rel="noopener"><img src="../images/research/moire-lattice-motion.png" alt="In-plane and out-of-plane lattice motion in a TMD bilayer and the effect of a rigid tilt on local stacking" loading="lazy"></a>
-  </div>
-  <div class="slider-dots">
-    <button class="slider-btn prev" aria-label="Previous figure" onclick="changeSlide('slider-moire', -1)">‹</button>
-    <button class="dot active" aria-label="Figure 1 of 2" onclick="goToSlide('slider-moire', 0)"></button>
-    <button class="dot" aria-label="Figure 2 of 2" onclick="goToSlide('slider-moire', 1)"></button>
-    <button class="slider-btn next" aria-label="Next figure" onclick="changeSlide('slider-moire', 1)">›</button>
-  </div>
-</div>
-
-<div class="research-feature-text" markdown="1">
-
-## Moiré electron–phonon coupling {#moire-materials-and-electron-phonon-coupling}
-
-I derived the electron–phonon coupling from a continuum model of relaxed, twisted TMD homobilayers. I identified strongly coupled low-energy moiré phonons and calculated how the coupling strength varies with twist angle and Fermi energy.
 
 </div>
 
