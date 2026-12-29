@@ -90,9 +90,28 @@ I used a nonperturbative polaron approach to calculate absorption spectra in WSe
 
 ## Bond order and loop currents {#strongly-correlated-phases-and-ordering-phenomena}
 
-On a square lattice, distinct patterns of bond order can produce the same flux pattern. I mapped these states within the loop-current subspace using mean-field theory. In related work, I study loop-current fluctuations with a large-<em>N</em> Yukawa–SYK model.
+On a square lattice, distinct patterns of bond order can produce the same flux pattern. I mapped these states within the loop-current subspace using mean-field theory.
 
 <div class="project-links"><a href="https://doi.org/10.1103/3jqj-28q7">Paper</a> <span aria-hidden="true">|</span> <a href="https://github.com/lyfstefan/bond-order-flux-phases">Code</a></div>
+
+</div>
+
+</section>
+
+<section class="research-feature" markdown="1">
+
+<figure class="project-image loop-self-energies">
+  <a href="../images/research/loop-current-self-energies.svg" target="_blank" rel="noopener"><img src="../images/research/loop-current-self-energies.svg" alt="Fermion self-energy Σ(k) from exchange of a collective mode and boson self-energy Π(q) from a particle–hole bubble" width="500" height="355" loading="lazy"></a>
+  <figcaption>Large-<em>N</em> self-energy diagrams. Solid lines represent fermions and the wavy line represents the collective mode.</figcaption>
+</figure>
+
+<div class="research-feature-text" markdown="1">
+
+## Loop-current fluctuations {#loop-current-fluctuations}
+
+How do electrons near the Fermi surface respond as loop-current order sets in?
+
+I study this question with a large-<em>N</em> Yukawa–SYK model. The current couples to gradients of a fluctuating phase field. The resulting equations link the fermion self-energy to the dynamics of the collective mode.
 
 </div>
 
@@ -167,6 +186,18 @@ In this square-lattice model, four complex bond parameters describe the hopping 
   cursor: zoom-in;
 }
 .research-projects .project-image img { height: auto; max-height: 310px; }
+.research-projects .loop-self-energies { margin: 0; }
+.research-projects .loop-self-energies figcaption {
+  margin: .7rem 0 0;
+  padding-top: .6rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  font-size: .68rem;
+  font-style: normal;
+  line-height: 1.55;
+  text-align: left;
+}
+.research-projects .research-feature-text p + p { margin-top: .65rem; }
 .research-projects .slides { aspect-ratio: 1.12; border-radius: 0; }
 #slider-absorption .device-credit { text-align: center; font-size: .65rem; }
 #slider-absorption:not(:has(.slide:first-child.active)) .device-credit { visibility: hidden; }
