@@ -101,8 +101,8 @@ On a square lattice, distinct patterns of bond order can produce the same flux p
 <section class="research-feature" markdown="1">
 
 <figure class="project-image loop-self-energies">
-  <a href="../images/research/oneloop.png" target="_blank" rel="noopener"><img src="../images/research/oneloop.png" alt="A fermion bubble on the left and a fermion line exchanging a boson on the right" loading="lazy"></a>
-  <figcaption>One-loop diagrams for the boson (left) and fermion (right) self-energies.</figcaption>
+  <a href="../images/research/loop-current-self-energies.svg" target="_blank" rel="noopener"><img src="../images/research/loop-current-self-energies.svg" alt="Fermion self-energy Σ(k) from exchange of a collective mode and boson self-energy Π(q) from a particle–hole bubble" width="213" height="167" loading="lazy"></a>
+  <figcaption>Large-<em>N</em> self-energy diagrams. Solid lines represent fermions and the wavy line represents the collective mode.</figcaption>
 </figure>
 
 <div class="research-feature-text" markdown="1">

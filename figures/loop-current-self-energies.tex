@@ -1,0 +1,38 @@
+% From the repository root:
+% pdflatex -output-directory=/tmp figures/loop-current-self-energies.tex
+% pdftocairo -svg /tmp/loop-current-self-energies.pdf docs/images/research/loop-current-self-energies.svg
+\documentclass[tikz,border=3pt]{standalone}
+\usetikzlibrary{arrows.meta,decorations.markings,decorations.pathmorphing}
+\definecolor{ink}{HTML}{182E2D}
+\definecolor{mode}{HTML}{A24126}
+\begin{document}
+\begin{tikzpicture}[
+  text=ink, line cap=round, line join=round,
+  fermion/.style={draw=ink,line width=1.05pt,
+    postaction={decorate},decoration={markings,
+      mark=at position .53 with {\arrow{Triangle[length=7pt,width=6pt]}}}},
+  boson/.style={draw=mode,line width=1.05pt,decorate,
+    decoration={snake,amplitude=2.15pt,segment length=10.7pt}},
+  vertex/.style={circle,fill=ink,inner sep=0pt,minimum size=4.5pt},
+  every node/.style={font=\large,inner sep=1pt}]
+  \fill[white] (-3.73,-.22) rectangle (3.58,5.41);
+  % Fermion self-energy
+  \coordinate (a) at (-1.92,3.03);
+  \coordinate (b) at ( 1.92,3.03);
+  \draw[fermion] (a) -- (b);
+  \draw[boson] (a) arc[start angle=180,end angle=0,
+                       x radius=1.92cm,y radius=1.48cm];
+  \node at (-3.12,3.35) {$\Sigma(k)$};
+  \node at (0,3.34) {$G(k+q)$};
+  \node[text=mode] at (0,5.04) {$D(q)$};
+  % Boson self-energy
+  \coordinate (c) at (-1.92,1.13);
+  \coordinate (d) at ( 1.92,1.13);
+  \draw[fermion] (c) .. controls (-1.46,2.24) and (1.46,2.24) .. (d);
+  \draw[fermion] (d) .. controls (1.46,.02) and (-1.46,.02) .. (c);
+  \node at (-3.12,1.13) {$\Pi(q)$};
+  \node at (0,2.32) {$G(k+q)$};
+  \node at (0,-.04) {$G(k)$};
+  \foreach \p in {a,b,c,d} \node[vertex] at (\p) {};
+\end{tikzpicture}
+\end{document}
